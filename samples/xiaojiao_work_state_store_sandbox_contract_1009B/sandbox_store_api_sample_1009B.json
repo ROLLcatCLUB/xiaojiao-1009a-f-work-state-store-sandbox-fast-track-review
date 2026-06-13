@@ -1,0 +1,15 @@
+{
+  "operations": [
+    "loadWorkState",
+    "saveWorkState",
+    "loadWorkObject",
+    "saveWorkObject",
+    "appendEvent",
+    "createWorkObjectPatch",
+    "createTeacherReviewGate",
+    "updateTeacherReviewGate",
+    "resetPreviewStore",
+    "exportPreviewStoreSnapshot"
+  ],
+  "real_database_written": false
+}

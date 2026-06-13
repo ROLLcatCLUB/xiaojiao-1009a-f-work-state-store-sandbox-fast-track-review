@@ -1,0 +1,20 @@
+{
+  "light_entry": {
+    "surface_mode": "light_entry",
+    "primary_object": "today_priority"
+  },
+  "focus_surface": {
+    "surface_mode": "focus_surface",
+    "primary_object": "lesson_design_L003"
+  },
+  "semantic_confirmation": {
+    "surface_mode": "semantic_confirmation"
+  },
+  "handout_candidate_preview": {
+    "surface_mode": "handout_candidate_preview"
+  },
+  "teacher_review_gate": {
+    "surface_mode": "teacher_review_gate",
+    "teacher_review_required": true
+  }
+}

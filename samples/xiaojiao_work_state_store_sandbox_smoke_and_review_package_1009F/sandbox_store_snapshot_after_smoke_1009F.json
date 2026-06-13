@@ -1,0 +1,10 @@
+{
+  "work_state": {
+    "current_surface": "teacher_review_gate",
+    "version": 6
+  },
+  "event_log_count": 8,
+  "work_object_patch_count": 2,
+  "teacher_review_gate_count": 1,
+  "formal_apply_performed": false
+}

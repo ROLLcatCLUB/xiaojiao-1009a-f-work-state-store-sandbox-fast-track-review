@@ -1,0 +1,6 @@
+{
+  "action": "shorten_second_activity_candidate",
+  "patch_id": "patch_second_activity_preview_store_1009E",
+  "store": "xiaojiao.preview.work_object_patches",
+  "formal_apply_performed": false
+}

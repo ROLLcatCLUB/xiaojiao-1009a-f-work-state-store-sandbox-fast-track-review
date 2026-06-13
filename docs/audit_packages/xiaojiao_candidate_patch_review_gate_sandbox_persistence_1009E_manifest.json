@@ -1,0 +1,19 @@
+{
+  "package": "xiaojiao_candidate_patch_review_gate_sandbox_persistence_1009E",
+  "zip_entry_count": 9,
+  "zip_sha256": "986DD3198A69E851C6EC9476AF4559D6EBE46EAED9156F4908DBE596FECD2486",
+  "entries": [
+    "docs/audit/xiaojiao_candidate_patch_review_gate_sandbox_persistence_1009E_report.md",
+    "docs/audit/xiaojiao_candidate_patch_review_gate_sandbox_persistence_1009E_result.json",
+    "docs/foundation/xiaojiao_candidate_patch_review_gate_sandbox_persistence_1009E.json",
+    "docs/foundation/xiaojiao_candidate_patch_review_gate_sandbox_persistence_1009E.md",
+    "frontend/xiaojiao-preview.html",
+    "samples/xiaojiao_candidate_patch_review_gate_sandbox_persistence_1009E/handout_patch_store_trace_1009E.json",
+    "samples/xiaojiao_candidate_patch_review_gate_sandbox_persistence_1009E/section_patch_store_trace_1009E.json",
+    "samples/xiaojiao_candidate_patch_review_gate_sandbox_persistence_1009E/teacher_review_gate_store_trace_1009E.json",
+    "scripts/validate_xiaojiao_candidate_patch_review_gate_sandbox_persistence_1009E.py"
+  ],
+  "manifest_minus_zip": [],
+  "zip_minus_manifest": [],
+  "created_at": "2026-06-13T18:54:58.650202+00:00"
+}

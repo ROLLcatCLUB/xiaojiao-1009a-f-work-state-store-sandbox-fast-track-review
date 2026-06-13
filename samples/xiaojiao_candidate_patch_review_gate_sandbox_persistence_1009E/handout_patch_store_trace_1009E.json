@@ -1,0 +1,6 @@
+{
+  "action": "generate_handout_candidate",
+  "patch_id": "patch_handout_candidate_preview_store_1009E",
+  "store": "xiaojiao.preview.work_object_patches",
+  "formal_apply_performed": false
+}

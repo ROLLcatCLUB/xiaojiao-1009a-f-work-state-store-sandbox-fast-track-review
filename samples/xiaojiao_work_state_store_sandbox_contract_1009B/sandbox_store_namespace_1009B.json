@@ -1,0 +1,9 @@
+{
+  "namespace": [
+    "xiaojiao.preview.work_state",
+    "xiaojiao.preview.work_objects",
+    "xiaojiao.preview.event_log",
+    "xiaojiao.preview.work_object_patches",
+    "xiaojiao.preview.teacher_review_gates"
+  ]
+}

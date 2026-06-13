@@ -1,0 +1,19 @@
+{
+  "package": "xiaojiao_preview_local_store_implementation_1009C",
+  "zip_entry_count": 9,
+  "zip_sha256": "324F9494A34CAD21DC21EE18ADCB0E2A26A34B3B4957E7CE81B780AD05B3EC61",
+  "entries": [
+    "docs/audit/xiaojiao_preview_local_store_implementation_1009C_report.md",
+    "docs/audit/xiaojiao_preview_local_store_implementation_1009C_result.json",
+    "docs/foundation/xiaojiao_preview_local_store_implementation_1009C.json",
+    "docs/foundation/xiaojiao_preview_local_store_implementation_1009C.md",
+    "frontend/xiaojiao-preview.html",
+    "samples/xiaojiao_preview_local_store_implementation_1009C/initial_store_snapshot_1009C.json",
+    "samples/xiaojiao_preview_local_store_implementation_1009C/store_after_light_record_1009C.json",
+    "samples/xiaojiao_preview_local_store_implementation_1009C/store_after_open_lesson_focus_1009C.json",
+    "scripts/validate_xiaojiao_preview_local_store_implementation_1009C.py"
+  ],
+  "manifest_minus_zip": [],
+  "zip_minus_manifest": [],
+  "created_at": "2026-06-13T18:54:58.450657+00:00"
+}

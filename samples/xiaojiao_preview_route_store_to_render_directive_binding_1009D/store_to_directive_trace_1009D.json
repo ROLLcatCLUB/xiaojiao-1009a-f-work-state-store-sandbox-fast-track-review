@@ -1,0 +1,23 @@
+[
+  {
+    "step": 1,
+    "action": "loadWorkState",
+    "from": "xiaojiao.preview.work_state"
+  },
+  {
+    "step": 2,
+    "action": "mockComposer",
+    "input": "store work_state",
+    "output": "render_directive"
+  },
+  {
+    "step": 3,
+    "action": "renderSurface",
+    "surface": "light_entry"
+  },
+  {
+    "step": 4,
+    "action": "open_lesson_focus",
+    "store_update": "current_surface=focus_surface"
+  }
+]

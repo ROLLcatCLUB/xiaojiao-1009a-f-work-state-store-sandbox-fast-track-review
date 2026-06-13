@@ -1,0 +1,20 @@
+{
+  "package": "xiaojiao_work_state_store_sandbox_smoke_and_review_package_1009F",
+  "zip_entry_count": 10,
+  "zip_sha256": "F29A1EE1090662439BF152125C499E111B75AF1C529013B4D18AF354F5B26905",
+  "entries": [
+    "docs/audit/xiaojiao_work_state_store_sandbox_smoke_and_review_package_1009F_report.md",
+    "docs/audit/xiaojiao_work_state_store_sandbox_smoke_and_review_package_1009F_result.json",
+    "docs/foundation/xiaojiao_work_state_store_sandbox_smoke_and_review_package_1009F.json",
+    "docs/foundation/xiaojiao_work_state_store_sandbox_smoke_and_review_package_1009F.md",
+    "frontend/xiaojiao-preview.html",
+    "samples/xiaojiao_work_state_store_sandbox_smoke_and_review_package_1009F/boundary_check_1009F.json",
+    "samples/xiaojiao_work_state_store_sandbox_smoke_and_review_package_1009F/sandbox_store_snapshot_after_smoke_1009F.json",
+    "samples/xiaojiao_work_state_store_sandbox_smoke_and_review_package_1009F/user_review_questions_1009F.json",
+    "samples/xiaojiao_work_state_store_sandbox_smoke_and_review_package_1009F/work_state_store_smoke_trace_1009F.json",
+    "scripts/validate_xiaojiao_work_state_store_sandbox_smoke_and_review_package_1009F.py"
+  ],
+  "manifest_minus_zip": [],
+  "zip_minus_manifest": [],
+  "created_at": "2026-06-13T18:54:58.750901+00:00"
+}

@@ -1,0 +1,18 @@
+{
+  "package": "xiaojiao_preview_route_store_to_render_directive_binding_1009D",
+  "zip_entry_count": 8,
+  "zip_sha256": "957E4C2C09E33AED653D7B2422678D4CAD896317E2A9AED92FDF02CF7B0E9C0C",
+  "entries": [
+    "docs/audit/xiaojiao_preview_route_store_to_render_directive_binding_1009D_report.md",
+    "docs/audit/xiaojiao_preview_route_store_to_render_directive_binding_1009D_result.json",
+    "docs/foundation/xiaojiao_preview_route_store_to_render_directive_binding_1009D.json",
+    "docs/foundation/xiaojiao_preview_route_store_to_render_directive_binding_1009D.md",
+    "frontend/xiaojiao-preview.html",
+    "samples/xiaojiao_preview_route_store_to_render_directive_binding_1009D/render_directive_from_store_samples_1009D.json",
+    "samples/xiaojiao_preview_route_store_to_render_directive_binding_1009D/store_to_directive_trace_1009D.json",
+    "scripts/validate_xiaojiao_preview_route_store_to_render_directive_binding_1009D.py"
+  ],
+  "manifest_minus_zip": [],
+  "zip_minus_manifest": [],
+  "created_at": "2026-06-13T18:54:58.547564+00:00"
+}

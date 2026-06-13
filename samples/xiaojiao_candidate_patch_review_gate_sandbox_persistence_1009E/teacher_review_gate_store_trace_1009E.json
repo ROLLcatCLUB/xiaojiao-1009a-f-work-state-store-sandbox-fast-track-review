@@ -1,0 +1,11 @@
+{
+  "store": "xiaojiao.preview.teacher_review_gates",
+  "decision_options": [
+    "confirm",
+    "revise_then_confirm",
+    "defer",
+    "discard"
+  ],
+  "final_apply_allowed": false,
+  "formal_apply_performed": false
+}

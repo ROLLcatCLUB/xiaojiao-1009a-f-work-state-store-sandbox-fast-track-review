@@ -1,0 +1,17 @@
+{
+  "store_version": "1009F-preview-sandbox-v1",
+  "work_state": {
+    "work_state_id": "work_state_art_teacher_today_1009",
+    "current_surface": "light_entry",
+    "source": "preview_sandbox_seed"
+  },
+  "work_objects": [
+    "lesson_design_L003",
+    "handout_L003",
+    "lesson_section_L003_inquiry",
+    "evidence_note_L003"
+  ],
+  "event_log": [],
+  "work_object_patches": [],
+  "teacher_review_gates": []
+}
